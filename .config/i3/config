@@ -80,7 +80,7 @@ bar {
         status_command i3status -c ~/.config/i3/i3status/config
         i3bar_command i3bar --transparency
 
-        position bottom
+        position top
         mode hide
         hidden_state hide
         modifier Mod2

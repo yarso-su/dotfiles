@@ -1,6 +1,6 @@
 require("nvchad.configs.lspconfig").defaults()
 
-local servers = { "html", "cssls", "ts_ls", "astro", "tailwindcss", "eslint", "svelte", "gopls" } -- solargraphk
+local servers = { "html", "cssls", "ts_ls", "astro", "tailwindcss", "eslint", "svelte", "gopls", "pyright" } -- solargraphk
 vim.lsp.enable(servers)
 
--- read :h vim.lsp.config for changing options of lsp servers 
+-- read :h vim.lsp.config for changing options of lsp servers
