@@ -9,7 +9,7 @@ set $mod Mod4
 exec --no-startup-id xss-lock --transfer-sleep-lock -- i3lock --nofork --color 0c0c0c
 
 # enable tap to click
-exec_always xinput set-prop 9 329 1
+exec_always xinput set-prop 10 339 1
 
 # ---- KEYBINDINGS ----
 
